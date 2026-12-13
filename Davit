@@ -1,0 +1,342 @@
+#EXTM3U
+#EXTINF:0 tvg-id="ch4098" tvg-name="TEAM GeComedy HD" tvg-logo="http://hls.gd/images/chIcons/4098.png" tvg-rec="7", TEAM GeComedy HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch4098/mono.m3u8?token=1981mx.v2_VNUJZZ5iATm_BkK6bfpK9Ph0WdDCS0H1U73QuESegRb5qz1uHJR-0wi_uCCm4Cfxt4BddVMO_io
+#EXTINF:0 tvg-id="ch4165" tvg-name="TEAM GeMistic HD" tvg-logo="http://hls.gd/images/chIcons/4165.png" tvg-rec="7", TEAM GeMistic HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch4165/mono.m3u8?token=1981mx.v2_q8UgfU-RBz56SR2TNeBzaMZvNNSaSyXP-m4Kvqc-O8fN6yDMMB9NNQPewQgFUU6sZhyhU5NEgaU
+#EXTINF:0 tvg-id="ch1593" tvg-name="GE: 1 Arkhi HD" tvg-logo="http://hls.gd/images/chIcons/1593.png" tvg-rec="7", GE: 1 Arkhi HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1593/mono.m3u8?token=1981mx.v2_JZuqSq0MNBhlr40TL6w4CXkxmroMGORfb16DVYYxvAVC1mPt6uzZNH5i8RHoUl1HbhsWxK7GTnY
+#EXTINF:0 tvg-id="ch2822" tvg-name="GE: 1 Arkhi Sport HD" tvg-logo="http://hls.gd/images/chIcons/2822.png" tvg-rec="7", GE: 1 Arkhi Sport HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2822/mono.m3u8?token=1981mx.v2_ACjd8AXWHlPOtJ2Vs3iSqHg5KH35QmdDrzb9k4ht9XrZ3R830rFLxCSPk_-53RF-YvumkuzngC4
+#EXTINF:0 tvg-id="ch1205" tvg-name="GE: Ajara HD" tvg-logo="http://hls.gd/images/chIcons/1205.png" tvg-rec="7", GE: Ajara HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1205/mono.m3u8?token=1981mx.v2_UeW6TfNth55xnPW7CSb5Dg0NCJlNgraznT0LUcc-YzmpKR6l4Tivz_FydI7jHmV4WYdcoQE9xVc
+#EXTINF:0 tvg-id="ch2820" tvg-name="GE: Argo TV HD" tvg-logo="http://hls.gd/images/chIcons/2820.png" tvg-rec="7", GE: Argo TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2820/mono.m3u8?token=1981mx.v2_8LCJnZIm2rSkEXRv6ZPH1RPzoqsFhWPPZ7o9LngLPV1Nze5LKOBzDhtzKfFsdsD_PTQ2u9eGfc0
+#EXTINF:0 tvg-id="ch1615" tvg-name="GE: Agrotv HD" tvg-logo="http://hls.gd/images/chIcons/1615.png" tvg-rec="7", GE: Agrotv HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1615/mono.m3u8?token=1981mx.v2_Bz0I3YwioS3HQHujV4SkLBwI2MM9pGCt0uRN4-A_-_47DiDDeExb4tJHl3K5lgEoWLlMxwzYVZg
+#EXTINF:0 tvg-id="ch2816" tvg-name="GE: Akhali Formula HD" tvg-logo="http://hls.gd/images/chIcons/2816.png" tvg-rec="7", GE: Akhali Formula HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2816/mono.m3u8?token=1981mx.v2_1I8N1wanVU1ZuGZKIlyFXcaHyzs67GbW0uqXRBElUlwsuLdcszmRBe5MQk6RDm4EGFgFdKm-JWc
+#EXTINF:0 tvg-id="ch1602" tvg-name="GE: Batumi TV" tvg-logo="http://hls.gd/images/chIcons/1602.png" tvg-rec="7", GE: Batumi TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1602/mono.m3u8?token=1981mx.v2_sOtXnreSABkUsGlSdlhb8E1YBPAZDD1jBiBuP4pLCAx_2eyIyVDjDwPXb4_Xvdp2c6f_WbSSM68
+#EXTINF:0 tvg-id="ch1610" tvg-name="GE: Batumi 2" tvg-logo="http://hls.gd/images/chIcons/1610.png" tvg-rec="0", GE: Batumi 2
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1610/mono.m3u8?token=1981mx.v2_S24qvYf7IjXD-sPJDM6FXG6t813ZV1m2-ZjwCAt5WIWMpdJoyn1Z-wA_YSDdg2Han5AI-2lFzbE
+#EXTINF:0 tvg-id="ch1590" tvg-name="GE: BastiBuBu" tvg-logo="http://hls.gd/images/chIcons/1590.png" tvg-rec="7", GE: BastiBuBu
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1590/mono.m3u8?token=1981mx.v2_vnVHu9G2_1zeDs0AKZlcIPGATpVgBMGtU8QYde5cZ7h84sygOIQo9zOjnc_kI1TRIEAU6R262DA
+#EXTINF:0 tvg-id="ch2241" tvg-name="GE: BMG" tvg-logo="http://hls.gd/images/chIcons/2241.png" tvg-rec="7", GE: BMG
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2241/mono.m3u8?token=1981mx.v2_RF4w2ifGI4HINfQx8T2BZVkJu27fCezEdnKk7t8dPOoZ8akWgHjG3E0S5Ye8nPUFDqDXx-sn-2k
+#EXTINF:0 tvg-id="ch2817" tvg-name="GE: Chveni Arkhi" tvg-logo="http://hls.gd/images/chIcons/2817.png" tvg-rec="7", GE: Chveni Arkhi
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2817/mono.m3u8?token=1981mx.v2_JI5Q0EqXPtVuSUNzMwRvPGJ-jp4m9L621p0yb8cNZ0u_fdv4SAQGlXksROe1I6fKi02nliN1frc
+#EXTINF:0 tvg-id="ch1588" tvg-name="GE: Comedy Arkhi" tvg-logo="http://hls.gd/images/chIcons/1588.png" tvg-rec="7", GE: Comedy Arkhi
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1588/mono.m3u8?token=1981mx.v2_TVfVVrJa-vpS3atcI8LhArvXcL8pTYhXTYgAVPVlZOuNnTXuh6MfB2WxESxvfCP9TukImNQ6HNg
+#EXTINF:0 tvg-id="ch2044" tvg-name="GE: Channel Five" tvg-logo="http://hls.gd/images/chIcons/2044.png" tvg-rec="7", GE: Channel Five
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2044/mono.m3u8?token=1981mx.v2_x7VwoyYld0SkjNIctGEQCjthT-LYS2AM9U-u6OirHrXatHwR3q2CYW0L-F8h-72oEACuBnq184c
+#EXTINF:0 tvg-id="ch2040" tvg-name="GE: Dardimandi" tvg-logo="http://hls.gd/images/chIcons/2040.png" tvg-rec="7", GE: Dardimandi
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2040/mono.m3u8?token=1981mx.v2_J6HRSjZJtpVpLnNTdLMq7Vc1mQ5VUzfgT-7GwIDgdg9LPigEaOZ2foAjVzVMMOuICtsKU7JFcck
+#EXTINF:0 tvg-id="ch2042" tvg-name="GE: Dia TV" tvg-logo="http://hls.gd/images/chIcons/2042.png" tvg-rec="0", GE: Dia TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2042/mono.m3u8?token=1981mx.v2_ThQfbFcv2qXhyv_4ClhPSYwL-BthSlzMrOBDNEhMLUT3ac-gh4tXAYxz7gPQ9J6sS_5CcJ-N5J0
+#EXTINF:0 tvg-id="ch1612" tvg-name="GE: EuroNews" tvg-logo="http://hls.gd/images/chIcons/1612.png" tvg-rec="7", GE: EuroNews
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1612/mono.m3u8?token=1981mx.v2_6ZJGvRrEWOVSl2ZQeULwDA5rnZxW9vaD_32rE-Uh16nXQLtj8nFM5XXmvLExqdrlhuFNRmM4bVY
+#EXTINF:0 tvg-id="ch1591" tvg-name="GE: Enkibenki" tvg-logo="http://hls.gd/images/chIcons/1591.png" tvg-rec="7", GE: Enkibenki
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1591/mono.m3u8?token=1981mx.v2_sSzwWUNV54O0bcyYlm0G-f2SO4F77yfScXBwLv7aYYE-jpM0QDpW6VoSmDeWwHtUnjfyIvSFOm8
+#EXTINF:0 tvg-id="ch1595" tvg-name="GE: Ertsulovneba" tvg-logo="http://hls.gd/images/chIcons/1595.png" tvg-rec="7", GE: Ertsulovneba
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1595/mono.m3u8?token=1981mx.v2_t5idHKnsE0Fuhv6lrF7xqumsPU_o9ATI09IZZrBValemFO96z5y4FhzbKgRIfIfSjpZu5CtHpDI
+#EXTINF:0 tvg-id="ch2047" tvg-name="GE: Egrisi TV" tvg-logo="http://hls.gd/images/chIcons/2047.png" tvg-rec="7", GE: Egrisi TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2047/mono.m3u8?token=1981mx.v2_1kGAgevfz7ttiCeqlD5DlI4Y95eBWVCDZyUQcS3LUTDfAI9AoSycOmqz7WZVT-F-MKjg8j75pJ8
+#EXTINF:0 tvg-id="ch1211" tvg-name="GE: Formula HD" tvg-logo="http://hls.gd/images/chIcons/1211.png" tvg-rec="7", GE: Formula HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1211/mono.m3u8?token=1981mx.v2_TldP9RkzXB9YG61vYA_sSdcX5bjKcCNLojKkNTZrno7NC9H1NvzQHdLZt1EizBmSjwIbmkCvxK4
+#EXTINF:0 tvg-id="ch1597" tvg-name="GE: Guriatv HD" tvg-logo="http://hls.gd/images/chIcons/1597.png" tvg-rec="7", GE: Guriatv HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1597/mono.m3u8?token=1981mx.v2_gAGFv0hv_dQkAFKVG8qz4O9LFKQRyq6ciPC0zAq7gsynbqYcmrwjB27tZYFy0Q3lzMP8r99kg_w
+#EXTINF:0 tvg-id="ch1616" tvg-name="GE: Georgian Times" tvg-logo="http://hls.gd/images/chIcons/1616.png" tvg-rec="7", GE: Georgian Times
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1616/mono.m3u8?token=1981mx.v2_QYjG2-I53z38Lq6Dv-mBPf99MoE7q-2f_Rj5z2Vjau4RVhRUF7uGpe4kFu-PUDsb4DUqQOBYbTA
+#EXTINF:0 tvg-id="ch1594" tvg-name="GE: GDS" tvg-logo="http://hls.gd/images/chIcons/1594.png" tvg-rec="7", GE: GDS
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1594/mono.m3u8?token=1981mx.v2_grtXS-pNk8SWMO_GEYfyn3oR7bIWyRXiAEszrORWB6Cpk855-kLnVBpVi-Dh2H0hVAThCMAgtIM
+#EXTINF:0 tvg-id="ch3183" tvg-name="GE: GMS TV" tvg-logo="http://hls.gd/images/chIcons/3183.png" tvg-rec="0", GE: GMS TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3183/mono.m3u8?token=1981mx.v2_vEiAWIruC5-QPQbnu9wsi4fOXFcb_AqLzgYG0rZD1xAB9wgMwyQNIcBsuQtMGl03t7GxobK3ajY
+#EXTINF:0 tvg-id="ch2051" tvg-name="GE: Gurjaani" tvg-logo="http://hls.gd/images/chIcons/2051.png" tvg-rec="7", GE: Gurjaani
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2051/mono.m3u8?token=1981mx.v2_KC9C4v8Z70ZFZWGCQStqoPUhKuXt79J8yeWTT70nDIdeURRSoqKUWcb23oDrRJy_oGVRohJQXmw
+#EXTINF:0 tvg-id="ch1600" tvg-name="GE: Girchi TV HD" tvg-logo="http://hls.gd/images/chIcons/1600.png" tvg-rec="7", GE: Girchi TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1600/mono.m3u8?token=1981mx.v2_r1TsuTzAe1K_JwLrIw0ZZaBpdzrdwHwkKmiwYcWjy7arrhi1Isgx-AWgQCQqZh_KPWkdrGClNAE
+#EXTINF:0 tvg-id="ch1202" tvg-name="GE: Imedi" tvg-logo="http://hls.gd/images/chIcons/1202.png" tvg-rec="7", GE: Imedi
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1202/mono.m3u8?token=1981mx.v2_NFX_KlLqOvNyPeiO0mCy2tG1kyljgxbg3yV3HsLOacPMUnNInaM2ZLbHfH8JOqzTNHWn-EOrtew
+#EXTINF:0 tvg-id="ch2819" tvg-name="GE: Imervizia HD" tvg-logo="http://hls.gd/images/chIcons/2819.png" tvg-rec="7", GE: Imervizia HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2819/mono.m3u8?token=1981mx.v2_I0AMl4d33_i1Pc6R80QbnKKrDVWOgAEd6mSfRjibO-PsqTbEW125hCnSq7ri8ObYlNq_tqkK9sg
+#EXTINF:0 tvg-id="ch1697" tvg-name="GE: Konservatorebi HD" tvg-logo="http://hls.gd/images/chIcons/1697.png" tvg-rec="0", GE: Konservatorebi HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1697/mono.m3u8?token=1981mx.v2_-jA-SWe0a3MWaQ2E_b88m_jRHyqHI89DDkpoOxosef2jr-1L0UzJSF4kgx53NSK69Cm4-Hd5fWw
+#EXTINF:0 tvg-id="ch2238" tvg-name="GE: Kolkheti 89 TV" tvg-logo="http://hls.gd/images/chIcons/2238.png" tvg-rec="0", GE: Kolkheti 89 TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2238/mono.m3u8?token=1981mx.v2_d34o5-6ff8Uiv_EwpYh25_Jx0p5uFkjd8RzcKX_cWvMDm95VwyAtrjZzoNGpJG8h0OtT52TqRmo
+#EXTINF:0 tvg-id="ch1596" tvg-name="GE: Kavkasia HD" tvg-logo="http://hls.gd/images/chIcons/1596.png" tvg-rec="7", GE: Kavkasia HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1596/mono.m3u8?token=1981mx.v2_cQE-6FAedPTqAqWFaU2-IK8yYaaMOIkjP-DaHf9Q_3P7w9Jmv3dA-d0RLdHbPgarB070luZ0ha4
+#EXTINF:0 tvg-id="ch3186" tvg-name="GE: Liberty TV HD" tvg-logo="http://hls.gd/images/chIcons/3186.png" tvg-rec="7", GE: Liberty TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3186/mono.m3u8?token=1981mx.v2_7ke-yyawMGph_Up5AQwzX0LQHTek0zf1YjsotH8PeTUZtFbqccOUm-0FKfgQnw-Nbeadrsl29l4
+#EXTINF:0 tvg-id="ch1204" tvg-name="GE: Maestro TV" tvg-logo="http://hls.gd/images/chIcons/1204.png" tvg-rec="7", GE: Maestro TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1204/mono.m3u8?token=1981mx.v2_Fag4dx2t3DO_x8XFsSWvVqlnHoiNit2zE0_l_FRC-b-JKcnCLy_jDKyEJvP4wwvFi0UKwqSK8-M
+#EXTINF:0 tvg-id="ch1203" tvg-name="GE: Region News" tvg-logo="http://hls.gd/images/chIcons/1203.png" tvg-rec="7", GE: Region News
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1203/mono.m3u8?token=1981mx.v2_LQTa0Um2zTFlBycdWyXy8e83Jg1qtyZ_N3Qc2w9ikqxvpw3zOjukeqpDLpup7zT7dp2hyjni8AU
+#EXTINF:0 tvg-id="ch2048" tvg-name="GE: Mega TV HD" tvg-logo="http://hls.gd/images/chIcons/2048.png" tvg-rec="7", GE: Mega TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2048/mono.m3u8?token=1981mx.v2_YCN5MNHomMcvPvQFwoG_1N0yDY4ybR6iP1t7jiBQWAbDT9UTLUcB7--pO5vlrozu_HE5cRmLPlk
+#EXTINF:0 tvg-id="ch1589" tvg-name="GE: Marao" tvg-logo="http://hls.gd/images/chIcons/1589.png" tvg-rec="7", GE: Marao
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1589/mono.m3u8?token=1981mx.v2_STl7OVaGONoLrK_kelA7WFj4A3nTbmVSoLAW45dUrCi1wXIryeszLpncieYdEpAM9MIv_QRpVhc
+#EXTINF:0 tvg-id="ch1599" tvg-name="GE: MusicBox" tvg-logo="http://hls.gd/images/chIcons/1599.png" tvg-rec="0", GE: MusicBox
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1599/mono.m3u8?token=1981mx.v2_56aGYROlbODY_P-SovWW1WdxlceTnrXQpJ3IuvO7wQdZM_VMl3vzszbgxSqP7UI3QP4XobooZxs
+#EXTINF:0 tvg-id="ch2052" tvg-name="GE: Meteo24" tvg-logo="http://hls.gd/images/chIcons/2052.png" tvg-rec="0", GE: Meteo24
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2052/mono.m3u8?token=1981mx.v2_8_jyJkCars9LTfyI9qrY-Pk690D5pxkZXSyoZ_BEt2TwsF50DJKz7dFoZSkoSa96OMASq-C5JLY
+#EXTINF:0 tvg-id="ch2821" tvg-name="GE: Mall TV" tvg-logo="http://hls.gd/images/chIcons/2821.png" tvg-rec="0", GE: Mall TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2821/mono.m3u8?token=1981mx.v2_FeBG7QLcIZF06s4QeC8-tcFi9wFgcea7PKfmkFdGhVPPZWtO40SLgkCPHa-Dt-9yG2nL3lNRiUY
+#EXTINF:0 tvg-id="ch3308" tvg-name="GE: Mecxre Talga" tvg-logo="http://hls.gd/images/chIcons/3308.png" tvg-rec="7", GE: Mecxre Talga
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3308/mono.m3u8?token=1981mx.v2_DQ3OjoJJYqpxEVPymy9VavxcCfCAm2dPnNItzkILJvkwBpqORustiTeKTEf93aCzMPbMHfR8HcU
+#EXTINF:0 tvg-id="ch1212" tvg-name="GE: Obieqtivi HD" tvg-logo="http://hls.gd/images/chIcons/1212.png" tvg-rec="7", GE: Obieqtivi HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1212/mono.m3u8?token=1981mx.v2_m88Awg3LoPMDnFpvTVCK5atsmEf343Mwg8Z12K3jLLM7BTbAfgPVKg9H_rNuLJ7N2fB42Io8dE4
+#EXTINF:0 tvg-id="ch1611" tvg-name="GE: Odishi HD" tvg-logo="http://hls.gd/images/chIcons/1611.png" tvg-rec="0", GE: Odishi HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1611/mono.m3u8?token=1981mx.v2_2UXQH8TtY4I-sdzC5dRuahjWOrPMkOU3Wx72HQkBfFVld5RDZ2RnYV2snC83ul85wAOMkq9TiAQ
+#EXTINF:0 tvg-id="ch2046" tvg-name="GE: O2" tvg-logo="http://hls.gd/images/chIcons/2046.png" tvg-rec="7", GE: O2
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2046/mono.m3u8?token=1981mx.v2_PY3tRH-QRCeVVlzOD6O9TN83SktL1POMZ4tCxRndrVMDCC6ieq1b2mXIx0qHE5GWUWckNM0MPAA
+#EXTINF:0 tvg-id="ch1601" tvg-name="GE: Pos TV HD" tvg-logo="http://hls.gd/images/chIcons/1601.png" tvg-rec="7", GE: Pos TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1601/mono.m3u8?token=1981mx.v2_NZf0pS3wofEtMhomlhS4SZNeXXz_KW3X8vuqI-gvWKei0fA6u1EldfTfwFaiOXhKWz3Ikce_KXE
+#EXTINF:0 tvg-id="ch1598" tvg-name="GE: Puls" tvg-logo="http://hls.gd/images/chIcons/1598.png" tvg-rec="7", GE: Puls
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1598/mono.m3u8?token=1981mx.v2_iAyGWDbDZ2b0ebXmzifibrZReb_FttSlXCfB70W4yaUPg4JBWLthd32SIPY6zM18CAlf7tuQuyA
+#EXTINF:0 tvg-id="ch1200" tvg-name="GE: Pirveli HD" tvg-logo="http://hls.gd/images/chIcons/1200.png" tvg-rec="7", GE: Pirveli HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1200/mono.m3u8?token=1981mx.v2_6xPLA4SEPsc5psWkkkHEXgDjvt7rJKVh4K0CKgaRuOHHnBBMQ_rDkYFwY50XGFi7u4T6UN7lpDM
+#EXTINF:0 tvg-id="ch1208" tvg-name="GE: Palitra News" tvg-logo="http://hls.gd/images/chIcons/1208.png" tvg-rec="7", GE: Palitra News
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1208/mono.m3u8?token=1981mx.v2_DLt51B5IJroWW2yNjJ8vI7JuEAfVXGkJ9LRhVpnHy9Yj55RiWeiz1WNWC4yG7Q0QZXVLHQejw4Y
+#EXTINF:0 tvg-id="ch2059" tvg-name="GE: Parvana TV" tvg-logo="http://hls.gd/images/chIcons/2059.png" tvg-rec="0", GE: Parvana TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2059/mono.m3u8?token=1981mx.v2_r3svcoi7goTbY9oEYFILssCHRlvx6Z8bUEG7IfoOEMyuvTHuUkZqQ0Ue-X__Jvc0qLDBHAs6cWI
+#EXTINF:0 tvg-id="ch2057" tvg-name="GE: Positive TV" tvg-logo="http://hls.gd/images/chIcons/2057.png" tvg-rec="0", GE: Positive TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2057/mono.m3u8?token=1981mx.v2_juLWI2STsvxlBMlWmM81G1VNjzF1WJ-R5t-PaUdgrzmHEJqmVdp8F-MqoJTAkuj2TmWXRRxyEjU
+#EXTINF:0 tvg-id="ch2823" tvg-name="GE: Parlament TV" tvg-logo="http://hls.gd/images/chIcons/2823.png" tvg-rec="7", GE: Parlament TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2823/mono.m3u8?token=1981mx.v2_lAWvzBcRpC6MvY5i_sYnwMgvFrdvA2bmNxwTUDPTAa_Av5pYXjA0Xojl1RedzHEi6nZrlkRH-3s
+#EXTINF:0 tvg-id="ch2039" tvg-name="GE: Qartuli TV HD" tvg-logo="http://hls.gd/images/chIcons/2039.png" tvg-rec="7", GE: Qartuli TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2039/mono.m3u8?token=1981mx.v2_CqmTJo2MN6m_BIC5advyjJsi0ZNGkn4WwUaEE0qUZ_zcBVUVcfXP77E1RxKrRzuySrvSfsOTHZk
+#EXTINF:0 tvg-id="ch2050" tvg-name="GE: Qartuli Arkhi" tvg-logo="http://hls.gd/images/chIcons/2050.png" tvg-rec="7", GE: Qartuli Arkhi
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2050/mono.m3u8?token=1981mx.v2_udgv0fVeiVWwpZAI7EOG0GdprLas4-XwAcFSYDTQ7HJKuOKWimuxfoyuUzcyu9rbjo8HrqE6K4E
+#EXTINF:0 tvg-id="ch1207" tvg-name="GE: Rustavi 2" tvg-logo="http://hls.gd/images/chIcons/1207.png" tvg-rec="7", GE: Rustavi 2
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1207/mono.m3u8?token=1981mx.v2_3W93biEAgL-lvzvO1peoLK2R8Boillx0tBacMnudJw4sJuKgrWfYKyzVJ0yirzPZ_REpLAy73DU
+#EXTINF:0 tvg-id="ch1614" tvg-name="GE: Regbi TV" tvg-logo="http://hls.gd/images/chIcons/1614.png" tvg-rec="7", GE: Regbi TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1614/mono.m3u8?token=1981mx.v2_eIV4K1qeB9Jm_PZ5eZagD4usT7DjAK-ftiyjcQkgMOIcqB_w07hJVf_lkPu1vziqGquy_9BcsZU
+#EXTINF:0 tvg-id="ch2239" tvg-name="GE: Rioni HD" tvg-logo="http://hls.gd/images/chIcons/2239.png" tvg-rec="7", GE: Rioni HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2239/mono.m3u8?token=1981mx.v2_9Gx1l89lKYKeI-FVnKNgOqzApUnqaODryyFiRdiA5x0dE0guZjLlYH_fN2teV9olHd48rliFvLc
+#EXTINF:0 tvg-id="ch1199" tvg-name="GE: Setanta Sports 1 Georgia HD" tvg-logo="http://hls.gd/images/chIcons/1199.png" tvg-rec="7", GE: Setanta Sports 1 Georgia HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1199/mono.m3u8?token=1981mx.v2_8JHhkPgKIhj7wgw3ac5JYPix4MBvQZA8FJfTOhNwt1fKLy_ZnPN4zWv6-uWyYxqd6FxYKhgP6kk
+#EXTINF:0 tvg-id="ch1206" tvg-name="GE: Setanta Sports 2 Georgia HD" tvg-logo="http://hls.gd/images/chIcons/1206.png" tvg-rec="7", GE: Setanta Sports 2 Georgia HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1206/mono.m3u8?token=1981mx.v2_nZByz4z0I64h56oHbTbn3sIw0V9htdndfu-z2dVYvUpAKYDM6z7cIb4oohSpkkuIen5yvVQBIaA
+#EXTINF:0 tvg-id="ch2060" tvg-name="GE: Setanta Sports 3 Georgia HD" tvg-logo="http://hls.gd/images/chIcons/2060.png" tvg-rec="7", GE: Setanta Sports 3 Georgia HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2060/mono.m3u8?token=1981mx.v2_awH8bEMXaYAbG4uT5zJGZPO14Gjy-DjvIWRx-bpGbhfypAC7QsQEcMg_SpGTE3prpVjUECJDGLo
+#EXTINF:0 tvg-id="ch1603" tvg-name="GE: Silk Sport 1 HD" tvg-logo="http://hls.gd/images/chIcons/1603.png" tvg-rec="7", GE: Silk Sport 1 HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1603/mono.m3u8?token=1981mx.v2_aOpUMSa8Wn0-swmDam6Q2FSU7DxKHQb9AHCR1C-mt6ZlqJCUacziddox3eWm_76nSO2NyNQ4-90
+#EXTINF:0 tvg-id="ch1604" tvg-name="GE: Silk Sport 2 HD" tvg-logo="http://hls.gd/images/chIcons/1604.png" tvg-rec="7", GE: Silk Sport 2 HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1604/mono.m3u8?token=1981mx.v2_xL6x205pxb-3OAWNUNzHHk73HzVHbbesCvc0vQS63a3oGS9umR1RuNSZTYDm9BjINpi10EaqR9g
+#EXTINF:0 tvg-id="ch1605" tvg-name="GE: Silk Sport 3 HD" tvg-logo="http://hls.gd/images/chIcons/1605.png" tvg-rec="7", GE: Silk Sport 3 HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1605/mono.m3u8?token=1981mx.v2_JvgaXK-ROdvOvak3FIvqSno22QUqM1AivSx_7p7JqRcqYA1aprQj9d3lDuupUnedjtcf610zGRs
+#EXTINF:0 tvg-id="ch1592" tvg-name="GE: Silk Universal HD" tvg-logo="http://hls.gd/images/chIcons/1592.png" tvg-rec="7", GE: Silk Universal HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1592/mono.m3u8?token=1981mx.v2_f_II1Xn3TMoNHc2fF6i1WqU1ddfDwfgXcK05prYwkG5KQSySLPxQxXNmWQu8PSHD_ngVGjY2T_g
+#EXTINF:0 tvg-id="ch1620" tvg-name="GE: Silk Documentary" tvg-logo="http://hls.gd/images/chIcons/1620.png" tvg-rec="7", GE: Silk Documentary
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1620/mono.m3u8?token=1981mx.v2_rfVO3Ficp9Z2fGlYUW_lJK3zyv3bCUUBvalhxnE1KMHY4hCSRpUgjyT4pU_CK1VzfOgUp64wp-M
+#EXTINF:0 tvg-id="ch1607" tvg-name="GE: Silk Kino Collection" tvg-logo="http://hls.gd/images/chIcons/1607.png" tvg-rec="7", GE: Silk Kino Collection
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1607/mono.m3u8?token=1981mx.v2_qzZ4ylFOaI7gNYI_D_CWmtShUZ_yZVFuMif-dyafLQU5YWOp99gwp3m7qWzwgmlx9H9JGfLkzQk
+#EXTINF:0 tvg-id="ch1606" tvg-name="GE: Silk Kids" tvg-logo="http://hls.gd/images/chIcons/1606.png" tvg-rec="7", GE: Silk Kids
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1606/mono.m3u8?token=1981mx.v2_ZxQlqcW51HTQnElvnjxLMBCOmr-WqoTkLqkGrdadnQpKCIznensOr3dQD8il3S_3oDgZTZ2pPz4
+#EXTINF:0 tvg-id="ch1608" tvg-name="GE: Silk Kino Holiwood" tvg-logo="http://hls.gd/images/chIcons/1608.png" tvg-rec="7", GE: Silk Kino Holiwood
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1608/mono.m3u8?token=1981mx.v2_RHHZ1uMUPJ0htkv6ZG1-hDgWPzR6bMPzFkP98lq3CLxm0FDvR998aPNaar-d38kTgkAMJ6Ctk6Q
+#EXTINF:0 tvg-id="ch1613" tvg-name="GE: Samefo Arkhi HD" tvg-logo="http://hls.gd/images/chIcons/1613.png" tvg-rec="7", GE: Samefo Arkhi HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1613/mono.m3u8?token=1981mx.v2_4fhV_wzSzEgMxIW06JvwR1omji4NrzE6UEcenXPSqtzJT32PzHRi_JaE5LsbHTKkn9HkLE1jT34
+#EXTINF:0 tvg-id="ch2049" tvg-name="GE: Sdasu TV" tvg-logo="http://hls.gd/images/chIcons/2049.png" tvg-rec="7", GE: Sdasu TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2049/mono.m3u8?token=1981mx.v2_L227TsO4hhzu6ruh1p4cBVP8Jb5-llrIuyblPoQEazl-K7Q1ENt2jHz1Uoi5xe3kx6_3GbzbRSU
+#EXTINF:0 tvg-id="ch2055" tvg-name="GE: Stereo Plus" tvg-logo="http://hls.gd/images/chIcons/2055.png" tvg-rec="0", GE: Stereo Plus
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2055/mono.m3u8?token=1981mx.v2_yGyIoSYAcnYJTMCBjc-D0idWOoRd7EFv5wZwoxIl6KWnvZsHT7qWlY9gNWXSaKmJsz1K5yED-gg
+#EXTINF:0 tvg-id="ch2815" tvg-name="GE: Starvision TV HD" tvg-logo="http://hls.gd/images/chIcons/2815.png" tvg-rec="7", GE: Starvision TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2815/mono.m3u8?token=1981mx.v2_EgdstCtHcRe37glBjPyunaaxRaWARXyH5vdfclPg8Y9WYwjdVEBZl2KH7Ps3OR1U7mtqwbfXAAk
+#EXTINF:0 tvg-id="ch2041" tvg-name="GE: Tavisupali Arkhi HD" tvg-logo="http://hls.gd/images/chIcons/2041.png" tvg-rec="7", GE: Tavisupali Arkhi HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2041/mono.m3u8?token=1981mx.v2_aSBdNbENh4Y2sp5JlChgGC9WbzXRerKAHSQwyeG8hbhH9YWwkiyJbfnpzDliiOXMJBg-CWrFCuw
+#EXTINF:0 tvg-id="ch1198" tvg-name="GE: Trialeti" tvg-logo="http://hls.gd/images/chIcons/1198.png" tvg-rec="7", GE: Trialeti
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1198/mono.m3u8?token=1981mx.v2_ScCLZfMar9F4aedaym9p9UckXJtGH_4CSzcLGxTKMNOIxgYtkRxA_A5sc-d4mOIsJ781uSsjACA
+#EXTINF:0 tvg-id="ch2037" tvg-name="GE: TV4" tvg-logo="http://hls.gd/images/chIcons/2037.png" tvg-rec="7", GE: TV4
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2037/mono.m3u8?token=1981mx.v2_nbGrUGsCyfyXLHlLUBCk3nC2wZ25v_c31W5q60oz7Hr6Cq5ESxjLWnTZog7_Gsra6ycdmjeGcM8
+#EXTINF:0 tvg-id="ch1210" tvg-name="GE: TV25" tvg-logo="http://hls.gd/images/chIcons/1210.png" tvg-rec="7", GE: TV25
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1210/mono.m3u8?token=1981mx.v2_ZRH9OkGhh_VmFBVxNzVG6vwUPHgvhcKTcWbhVTnGI5T7S6Do9_X0K-f0pytjK7wNRTLyUGibBbs
+#EXTINF:0 tvg-id="ch2038" tvg-name="GE: TV Monitoringi" tvg-logo="http://hls.gd/images/chIcons/2038.png" tvg-rec="7", GE: TV Monitoringi
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2038/mono.m3u8?token=1981mx.v2_Bo_Pk97Z9E9_0HF-6_DBgoFaqEII0yAbYlB7-0whdQmUxRYcKbBye31odzLOHkcxWpvZ77awSK4
+#EXTINF:0 tvg-id="ch2053" tvg-name="GE: TV Mze" tvg-logo="http://hls.gd/images/chIcons/2053.png" tvg-rec="0", GE: TV Mze
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2053/mono.m3u8?token=1981mx.v2_zR-0XM4VMI5MMdqA9gsjLD_XdAwvX3zvHYR4EARobi5ofYWpsd8A2ej8p6d8fp5NLPkZR0NG9Vo
+#EXTINF:0 tvg-id="ch2043" tvg-name="GE: TokTV" tvg-logo="http://hls.gd/images/chIcons/2043.png" tvg-rec="7", GE: TokTV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2043/mono.m3u8?token=1981mx.v2_gOe2skfIInsQ-s7-zTHe5kP1PBSmx8uKG0T0iEc4Lo4bjpXo__R6onjXjjqPeW3bBOscZEbnqfo
+#EXTINF:0 tvg-id="ch2056" tvg-name="GE: TV 12" tvg-logo="http://hls.gd/images/chIcons/2056.png" tvg-rec="7", GE: TV 12
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2056/mono.m3u8?token=1981mx.v2_wrOBTtcgj5Lq0wVlrNIm3ct_bJtIbceoOWaFQT8z2w5QR-qtTHVRlncfqyrZ0eJmzrymtleLFl8
+#EXTINF:0 tvg-id="ch2058" tvg-name="GE: AR TV" tvg-logo="http://hls.gd/images/chIcons/2058.png" tvg-rec="0", GE: AR TV
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2058/mono.m3u8?token=1981mx.v2_p2xV-wL9AFTHny96esiNCZmsOGben_jk9UFcRO89iOIlXBAekqBQF4b5JS_rz9UmYnCQZj9jEiI
+#EXTINF:0 tvg-id="ch2240" tvg-name="GE: TVC" tvg-logo="http://hls.gd/images/chIcons/2240.png" tvg-rec="7", GE: TVC
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2240/mono.m3u8?token=1981mx.v2_guytD0E19FAxQnqYKcLCCUGLQjJ2-j-bOnktRea7tfXkSQfuuPUmUGPZI3docjMI-m2M2KBtVPM
+#EXTINF:0 tvg-id="ch3184" tvg-name="GE: Viva Georgia HD" tvg-logo="http://hls.gd/images/chIcons/3184.png" tvg-rec="0", GE: Viva Georgia HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3184/mono.m3u8?token=1981mx.v2_YOIOOVeP06Pxx1hI7eT0Qfl4AfrCyiQi-Dyh1L0INPc4ayR8eU1h3TXRLWBF9o0tYAti6kEK-4s
+#EXTINF:0 tvg-id="ch3185" tvg-name="GE: Wedding TV HD" tvg-logo="http://hls.gd/images/chIcons/3185.png" tvg-rec="7", GE: Wedding TV HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3185/mono.m3u8?token=1981mx.v2_9LeydLbyi9jl7RcwouclHi5-RDCYuo_QJDTk71BhK60D8M4bH-zkluyCSLg5uD7_rnVJOkwFISA
+#EXTINF:0 tvg-id="ch2317" tvg-name="GE: Digi+ HD" tvg-logo="http://hls.gd/images/chIcons/2317.png" tvg-rec="7", GE: Digi+ HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2317/mono.m3u8?token=1981mx.v2_2IyAbJCb7TfAGHx4lF_IH737ckw4rLKkBYrUXeKwpogqX4_6WwU2HAxG98mfwhJcfYfPQmOu0Yg
+#EXTINF:0 tvg-id="ch2315" tvg-name="GE: Digi+ Family HD" tvg-logo="http://hls.gd/images/chIcons/2315.png" tvg-rec="7", GE: Digi+ Family HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2315/mono.m3u8?token=1981mx.v2_Ydpc2QyU-kRZe_yPR73dLLk7o_NT36-6kggDoNECvMgyZB3Lyg9LX_hmOpYzDiWdZcRCdNoXmEQ
+#EXTINF:0 tvg-id="ch2316" tvg-name="GE: Digi+ Cinema HD" tvg-logo="http://hls.gd/images/chIcons/2316.png" tvg-rec="7", GE: Digi+ Cinema HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2316/mono.m3u8?token=1981mx.v2_Ddy4tPQWOrYN0D_ImvvuycduuJ6m8suJMugTPjvcVk9ftN5r1oHSSV35SSg-NSVN3t7t4cOOHaM
+#EXTINF:0 tvg-id="ch2318" tvg-name="GE: Digi+ Action HD" tvg-logo="http://hls.gd/images/chIcons/2318.png" tvg-rec="7", GE: Digi+ Action HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2318/mono.m3u8?token=1981mx.v2_xI_4-_O5CL-UY0PFmcnKOImMJDq4H3R7OXtgJtdLCC9CNjslpkDZG-JrKlI91eOTWGxDNBLPn64
+#EXTINF:0 tvg-id="ch2319" tvg-name="GE: Digi+ Drama HD" tvg-logo="http://hls.gd/images/chIcons/2319.png" tvg-rec="7", GE: Digi+ Drama HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2319/mono.m3u8?token=1981mx.v2__S-3ltfXuyDH0Bqj0NRXK9XqFn4KgG6m-fiDLXnNwSSD9wQsxDg8rPu_DZ0woOAQJM9BtIgDwfw
+#EXTINF:0 tvg-id="ch2320" tvg-name="GE: Digi+ Horror HD" tvg-logo="http://hls.gd/images/chIcons/2320.png" tvg-rec="7", GE: Digi+ Horror HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2320/mono.m3u8?token=1981mx.v2_U0enDmu9m_UGaHcCwDuBzgzeFJfyIHAYGLEav22BTxkV8V8RWuMwK1KMDD1Nhcz05myc52TDMDQ
+#EXTINF:0 tvg-id="ch2321" tvg-name="GE: Digi+ Premiere HD" tvg-logo="http://hls.gd/images/chIcons/2321.png" tvg-rec="7", GE: Digi+ Premiere HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2321/mono.m3u8?token=1981mx.v2__CRV3X_PokyNtvC-eGJqRozbym9zF8ebr_pWLwsUeqfwM7W4KKkBcIkHoSnz0o50fs1-UrVC9AU
+#EXTINF:0 tvg-id="ch2322" tvg-name="GE: Digi+ Comedy HD" tvg-logo="http://hls.gd/images/chIcons/2322.png" tvg-rec="7", GE: Digi+ Comedy HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2322/mono.m3u8?token=1981mx.v2_5ex_qwrbCUCMR75J9KE4YBNLjQME9Am1Rigpgt_0NutY94JprkiGurGasY9eo120um9ov431Vm0
+#EXTINF:0 tvg-id="ch2323" tvg-name="GE: DIGI+ Series HD" tvg-logo="http://hls.gd/images/chIcons/2323.png" tvg-rec="7", GE: DIGI+ Series HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2323/mono.m3u8?token=1981mx.v2_cK0Q08z9rc-Tlkfl6UjHM1GbAIOlNXQPn65xQzmdUztpgGPUxkdU6BEJygF1sLD4MCnuyucgAeU
+#EXTINF:0 tvg-id="ch2324" tvg-name="GE: Digi+ Kids HD" tvg-logo="http://hls.gd/images/chIcons/2324.png" tvg-rec="7", GE: Digi+ Kids HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2324/mono.m3u8?token=1981mx.v2_6JLejdF7dBFeYMfimGP-yXSJVOCLwe4gVlaNcYJhmEYNqgwhZIGXODw4qx-eWsYGWav0jlLx59w
+#EXTINF:0 tvg-id="ch2325" tvg-name="GE: Digi+ Music HD" tvg-logo="http://hls.gd/images/chIcons/2325.png" tvg-rec="0", GE: Digi+ Music HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2325/mono.m3u8?token=1981mx.v2_ddzBJZ9ym13h1wr5Y8yzfyw1xTlK6Y0MA_0to_pkTFEikVsuNXa6Z8vEmLUm6YBmQnUut5-ZJAs
+#EXTINF:0 tvg-id="ch1493" tvg-name="GE: Digi+ Documentary HD" tvg-logo="http://hls.gd/images/chIcons/1493.png" tvg-rec="7", GE: Digi+ Documentary HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1493/mono.m3u8?token=1981mx.v2__xG1P-WJgOkbYzPrk7aIbapmhFZ_HrOJQ_wGoVCdJK0qqK-5EULem7mwIJr2Hm2p-VDc9bmsLc4
+#EXTINF:0 tvg-id="ch387" tvg-name="GE: Digi+ City HD" tvg-logo="http://hls.gd/images/chIcons/387.png" tvg-rec="7", GE: Digi+ City HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch387/mono.m3u8?token=1981mx.v2_vVxBAbyakDny3am93vJrbR-wLHCVJEW8X2uPEjuqW6rHfPbM9vxAjNjkvmoKzfQ9kdRklrrKtQ
+#EXTINF:0 tvg-id="ch389" tvg-name="GE: Digi+ Hits HD" tvg-logo="http://hls.gd/images/chIcons/389.png" tvg-rec="7", GE: Digi+ Hits HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch389/mono.m3u8?token=1981mx.v2_42gZzb7kawbu_hPnDHblAqOsDHXX_-DTGqViHsxm5AbbyJvyCMxVpXprzhrjhftkeGHwCul7GA
+#EXTINF:0 tvg-id="ch2814" tvg-name="Digi+ Georgian HD" tvg-logo="http://hls.gd/images/chIcons/2814.png" tvg-rec="7", Digi+ Georgian HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2814/mono.m3u8?token=1981mx.v2_UM3-RidnKuyMfPDYuB1UEnh2xlMq1aV3Ufk7B1Bj3TSLLZFE5xbiUyDQBmSR1UfEHk7nTbCY5Is
+#EXTINF:0 tvg-id="ch2327" tvg-name="GE: Digi+ 4K" tvg-logo="http://hls.gd/images/chIcons/2327.png" tvg-rec="7", GE: Digi+ 4K
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2327/mono.m3u8?token=1981mx.v2_-0wfSwAJNlSLvNrgrOCJ_6o2bCRQVjPKIOk6p-6bEhD1o8PQ4vMyqcZri0rTet7gx3Z_Yu_A4UY
+#EXTINF:0 tvg-id="ch2328" tvg-name="GE: Digi + 4K 2" tvg-logo="http://hls.gd/images/chIcons/2328.png" tvg-rec="7", GE: Digi + 4K 2
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2328/mono.m3u8?token=1981mx.v2_96WJy7jzuzWxFajELYs46oHjbxpom0pi8ONP1u1kDa6I3vb78fQxg-DbZ0FHzKSd0ryLKP4w1vg
+#EXTINF:0 tvg-id="ch416" tvg-name="GE: Comedie+ HD" tvg-logo="http://hls.gd/images/chIcons/416.png" tvg-rec="7", GE: Comedie+ HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch416/mono.m3u8?token=1981mx.v2_u4NIXsgS0hyJLpQ2W_3aHBa30L1bxih-FZBpB037tH7G4ijr8mandSAicnMVG-lvOCqADj7x3A
+#EXTINF:0 tvg-id="ch1583" tvg-name="GE: Kitchen+" tvg-logo="http://hls.gd/images/chIcons/1583.png" tvg-rec="7", GE: Kitchen+
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1583/mono.m3u8?token=1981mx.v2_WhqNvQp2a6eDo9unAWtIZpYn_Lsqyg6L4Kr5ju8LApIVCKbrgsbpFQZY2GT9sT-AC_fppGLBSOU
+#EXTINF:0 tvg-id="ch2329" tvg-name="GE: Christmas + HD" tvg-logo="http://hls.gd/images/chIcons/2329.png" tvg-rec="7", GE: Christmas + HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2329/mono.m3u8?token=1981mx.v2_rTlmBVq8CtXFGEwvzgCGvwooZq55S0dGMDlBHjOLHvqSqAfoItOvxumUQgfHYncC9AAfDLYqCw0
+#EXTINF:0 tvg-id="ch2390" tvg-name="GE: Planete+ HD" tvg-logo="http://hls.gd/images/chIcons/2390.png" tvg-rec="7", GE: Planete+ HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2390/mono.m3u8?token=1981mx.v2_aaidDKXLkiPqakkVRjrePomZe6ogoSx8PihuhyjLmAZgU02ZOn-PJDBLMMj9koUXrWqXP_vqsMk
+#EXTINF:0 tvg-id="ch2389" tvg-name="GE: Home+ HD" tvg-logo="http://hls.gd/images/chIcons/2389.png" tvg-rec="7", GE: Home+ HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch2389/mono.m3u8?token=1981mx.v2__oYwyk4wMHSUogaDvhs_bzBKaf13hE8fr5yd5J-UpOoeZ6kBgIast2oKyRMUrpkry0qbaJQ0QeE
+#EXTINF:0 tvg-id="ch1209" tvg-name="GE: BeyoncePlus HD" tvg-logo="http://hls.gd/images/chIcons/1209.png" tvg-rec="7", GE: BeyoncePlus HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch1209/mono.m3u8?token=1981mx.v2_Ah_O220xsTKflE7udAgGvC5vmndHmlJt1RC8ZnoYfvVESJ9K_WXxkGH9uGy-0ybGnCZrl--6hMA
+#EXTINF:0 tvg-id="ch3102" tvg-name="GE: CINE+ Ocs HD" tvg-logo="http://hls.gd/images/chIcons/3102.png" tvg-rec="7", GE: CINE+ Ocs HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3102/mono.m3u8?token=1981mx.v2_ihLIvn8_9-eyQi69QbUtUSdrOvPVqnGn6nObxpxCON18LYJbnmBlHubNJmle1wFRcXzaT54igZ8
+#EXTINF:0 tvg-id="ch3103" tvg-name="GE: CINE+ Frisson HD" tvg-logo="http://hls.gd/images/chIcons/3103.png" tvg-rec="7", GE: CINE+ Frisson HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3103/mono.m3u8?token=1981mx.v2_QkVJwBqD7nm_GwfGfIzcUHM2oNs_-Fv5YFK5Y8nn9mPz051t9KfSNBaQebJnxqoQjrQpWafG8n8
+#EXTINF:0 tvg-id="ch3104" tvg-name="GE: CINE+ Emotion HD" tvg-logo="http://hls.gd/images/chIcons/3104.png" tvg-rec="7", GE: CINE+ Emotion HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3104/mono.m3u8?token=1981mx.v2_v4yhd_q7SMzELBraEdumlCmq9AHH-xDXWdzEHI5TtKORIYLbUuoiwNDYUP1HFpWtpvcvXYdGb8g
+#EXTINF:0 tvg-id="ch3105" tvg-name="GE: CINE+ Family HD" tvg-logo="http://hls.gd/images/chIcons/3105.png" tvg-rec="7", GE: CINE+ Family HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3105/mono.m3u8?token=1981mx.v2_-LDVCl3rfN1mAd7wU3cMP9bUDGazTilWlm_1f9L1sU4VUJOyUNyUfKTvjb1hxx5zt_a7Zv_EVPY
+#EXTINF:0 tvg-id="ch3106" tvg-name="GE: CINE+ Festival HD" tvg-logo="http://hls.gd/images/chIcons/3106.png" tvg-rec="7", GE: CINE+ Festival HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3106/mono.m3u8?token=1981mx.v2_S0UXPVpfeUDx7fDzAKxfQXSbFgdQ9PARRoAESmvrWw4Tq6QLCBR7I1E7L-HGQUKDBu9GOGe_9tI
+#EXTINF:0 tvg-id="ch3107" tvg-name="GE: CINE+ Classic HD" tvg-logo="http://hls.gd/images/chIcons/3107.png" tvg-rec="7", GE: CINE+ Classic HD
+#EXTGRP:36. Georgia
+http://5.hls.gd/ch3107/mono.m3u8?token=1981mx.v2_PjzPvuEuQQXDUTh08W1sNI24mOuEWJ4OuMtWUderFlHUJAsAWl-5St2-Lb6MP5vdrfrSjm6xXrQ
+#EXTINF:-1, Приятного просмотра
+https://alensat.at.ua/alensat.com.mp4
